@@ -12,14 +12,12 @@
 
 <br/><br/>
 
-<marquee behavior="scroll" direction="left" scrollamount="6">
-<b>Data Scientist &nbsp;•&nbsp; AI/ML Engineer &nbsp;•&nbsp; Deep Learning Engineer &nbsp;•&nbsp; Data Analyst &nbsp;</b>
-</marquee>
+<b>Data Scientist &nbsp;•&nbsp; AI/ML Engineer &nbsp;•&nbsp; Deep Learning Engineer &nbsp;•&nbsp; Data Analyst</b>
 
-<br/>
+<br/><br/>
 
 <a href="#-about-me">About</a> •
-<a href="#️-technical-skills">Skills</a> •
+<a href="#%EF%B8%8F-technical-skills">Skills</a> •
 <a href="#-featured-projects">Projects</a> •
 <a href="#-contribution-activity">Activity</a> •
 <a href="#-github-statistics">Stats</a> •
@@ -40,7 +38,7 @@
 <table width="100%">
 <tr>
 <td width="150" align="center" valign="top">
-<img src="https://raw.githubusercontent.com/sandraem849-sys/sandraem849-sys/main/profile.png" width="140" height="140" style="border-radius:50%;object-fit:cover;border:3px solid #2563EB;"/>
+<img src="https://raw.githubusercontent.com/sandraem849-sys/sandraem849-sys/main/profile.png" width="140" alt="Sandra E.M"/>
 </td>
 <td valign="middle">
 
